@@ -1,0 +1,287 @@
+[
+ {
+  "slug": "comfort",
+  "name": "安慰",
+  "en": "Comfort",
+  "desc": "在伤心、孤单与失去中，让神的话成为贴近的抚慰。",
+  "tone": "amber",
+  "refs": [
+   "Isa.41.10",
+   "Ps.23.4",
+   "Matt.5.4",
+   "2Cor.1.3-4",
+   "Ps.34.18",
+   "John.14.1-3",
+   "Rom.8.38-39",
+   "Rev.21.4",
+   "Ps.46.1",
+   "Isa.43.2"
+  ]
+ },
+ {
+  "slug": "strength",
+  "name": "力量",
+  "en": "Strength",
+  "desc": "疲乏时重新得力，在软弱中经历基督够用的恩典。",
+  "tone": "indigo",
+  "refs": [
+   "Exod.15.2",
+   "Isa.40.29-31",
+   "Ps.27.1",
+   "Phil.4.13",
+   "Eph.6.10",
+   "2Cor.12.9",
+   "Hab.3.19",
+   "Neh.8.10",
+   "Ps.73.26",
+   "Isa.41.10"
+  ]
+ },
+ {
+  "slug": "peace",
+  "name": "平安",
+  "en": "Peace",
+  "desc": "不是环境无风浪，而是心在基督里安稳如锚。",
+  "tone": "sky",
+  "refs": [
+   "John.14.27",
+   "Phil.4.6-7",
+   "Isa.26.3",
+   "Ps.4.8",
+   "Num.6.24-26",
+   "Rom.5.1",
+   "Col.3.15",
+   "2Thess.3.16",
+   "Matt.11.28-30",
+   "John.16.33"
+  ]
+ },
+ {
+  "slug": "hope",
+  "name": "盼望",
+  "en": "Hope",
+  "desc": "在等待与不确定中，仰望那信实守约的神。",
+  "tone": "sage",
+  "refs": [
+   "Jer.29.11",
+   "Rom.15.13",
+   "Isa.40.31",
+   "Lam.3.22-24",
+   "Ps.42.11",
+   "Rom.8.24-25",
+   "1Pet.1.3",
+   "Heb.6.19",
+   "1Cor.13.13",
+   "Rev.21.5"
+  ]
+ },
+ {
+  "slug": "faith",
+  "name": "信心",
+  "en": "Faith",
+  "desc": "未见之事的确据，是把自己交托给那位可信的神。",
+  "tone": "gold",
+  "refs": [
+   "Heb.11.1",
+   "Heb.11.6",
+   "Rom.10.17",
+   "Mark.11.24",
+   "2Cor.5.7",
+   "Eph.2.8-9",
+   "Gal.2.20",
+   "Jas.1.5-6",
+   "Matt.17.20",
+   "1Pet.1.7"
+  ]
+ },
+ {
+  "slug": "love",
+  "name": "爱",
+  "en": "Love",
+  "desc": "神的爱先临到我们，也借我们流向身边的人。",
+  "tone": "rose",
+  "refs": [
+   "1Cor.13.4-8",
+   "John.3.16",
+   "1John.4.7-8",
+   "John.13.34-35",
+   "Rom.5.8",
+   "John.15.12-13",
+   "1Pet.4.8",
+   "Col.3.14",
+   "Matt.22.37-39",
+   "1John.4.18-19"
+  ]
+ },
+ {
+  "slug": "wisdom",
+  "name": "智慧",
+  "en": "Wisdom",
+  "desc": "敬畏耶和华是智慧的开端，在 日常的选择中活出敬畏。",
+  "tone": "plum",
+  "refs": [
+   "Prov.1.7",
+   "Prov.3.5-6",
+   "Jas.1.5",
+   "Ps.111.10",
+   "Prov.4.23",
+   "Job.28.28",
+   "Eph.5.15-17",
+   "Col.3.16",
+   "Prov.16.3",
+   "Ps.90.12"
+  ]
+ },
+ {
+  "slug": "gratitude",
+  "name": "感恩",
+  "en": "Gratitude",
+  "desc": "在平凡日子里数算恩典，让心学会向神举起来。",
+  "tone": "amber",
+  "refs": [
+   "1Thess.5.16-18",
+   "Ps.103.1-5",
+   "Ps.100.4-5",
+   "Phil.4.6",
+   "Col.3.17",
+   "Eph.5.20",
+   "Ps.118.24",
+   "2Cor.9.15",
+   "Heb.12.28",
+   "Ps.136.1"
+  ]
+ },
+ {
+  "slug": "repentance",
+  "name": "悔改",
+  "en": "Repentance",
+  "desc": "承认、回转、蒙赦免——在神面前重新开始。",
+  "tone": "clay",
+  "refs": [
+   "Ps.51.10-12",
+   "1John.1.9",
+   "Acts.3.19",
+   "Joel.2.13",
+   "Luke.15.20",
+   "Isa.1.18",
+   "Rom.2.4",
+   "2Cor.7.10",
+   "Ps.32.5",
+   "2Chr.7.14"
+  ]
+ },
+ {
+  "slug": "prayer",
+  "name": "祷告",
+  "en": "Prayer",
+  "desc": "把重担、感谢与疑问都带到神面前，学习与祂同行。",
+  "tone": "indigo",
+  "refs": [
+   "Matt.6.6-13",
+   "Phil.4.6-7",
+   "1Thess.5.17",
+   "Jas.5.16",
+   "1John.5.14-15",
+   "Matt.7.7-8",
+   "Jer.33.3",
+   "Rom.8.26",
+   "Luke.18.1",
+   "Ps.62.8"
+  ]
+ },
+ {
+  "slug": "christmas",
+  "name": "圣诞",
+  "en": "Advent & Christmas",
+  "desc": "道成肉身，光进入黑暗；以马内利，神与我们同在。",
+  "tone": "gold",
+  "refs": [
+   "Isa.9.6",
+   "Mic.5.2",
+   "Luke.1.30-33",
+   "Luke.2.10-14",
+   "Matt.1.21-23",
+   "John.3.16",
+   "Gal.4.4-5",
+   "Heb.2.14-15",
+   "2Cor.8.9",
+   "Rev.22.16"
+  ]
+ },
+ {
+  "slug": "resurrection",
+  "name": "复活",
+  "en": "Resurrection",
+  "desc": "基督已从死里复活，成为睡了之人初熟的果子。",
+  "tone": "sage",
+  "refs": [
+   "1Cor.15.3-4",
+   "1Cor.15.20-22",
+   "John.11.25-26",
+   "Rom.6.4-5",
+   "1Pet.1.3",
+   "Phil.3.10-11",
+   "1Thess.4.14",
+   "John.5.28-29",
+   "Rev.1.17-18",
+   "2Cor.4.14"
+  ]
+ },
+ {
+  "slug": "work",
+  "name": "职场",
+  "en": "Work & Vocation",
+  "desc": "无论做什么，都从心里做，像是给主做的。",
+  "tone": "slate",
+  "refs": [
+   "Col.3.23",
+   "Prov.16.3",
+   "2Thess.3.10",
+   "Eph.6.6-7",
+   "Eccl.9.10",
+   "Prov.22.29",
+   "Dan.6.4",
+   "1Cor.10.31",
+   "1Pet.4.10",
+   "Prov.12.24"
+  ]
+ },
+ {
+  "slug": "family",
+  "name": "婚姻家庭",
+  "en": "Marriage & Family",
+  "desc": "在爱、忠诚与饶恕中，建立蒙福的家庭关系。",
+  "tone": "rose",
+  "refs": [
+   "Gen.2.18",
+   "Gen.2.24",
+   "Eph.5.25",
+   "Eph.5.33",
+   "Col.3.18-21",
+   "Prov.22.6",
+   "Ps.127.3",
+   "Josh.24.15",
+   "1Tim.5.8",
+   "1Pet.3.7"
+  ]
+ },
+ {
+  "slug": "grace",
+  "name": "恩典",
+  "en": "Grace",
+  "desc": "不配得却白白领受的恩惠，是基督徒生命的底色。",
+  "tone": "sky",
+  "refs": [
+   "Eph.2.8-9",
+   "Rom.3.23-24",
+   "2Cor.12.9",
+   "Heb.4.16",
+   "2Tim.1.9",
+   "Titus.2.11-12",
+   "Rom.5.20-21",
+   "Gal.2.21",
+   "1Pet.5.10",
+   "Jas.4.6"
+  ]
+ }
+]

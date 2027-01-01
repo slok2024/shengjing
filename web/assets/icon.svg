@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c3154"/>
+      <stop offset="0.55" stop-color="#12213b"/>
+      <stop offset="1" stop-color="#0b1528"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.32" cy="0.22" r="0.85">
+      <stop offset="0" stop-color="#f0d391" stop-opacity=".26"/>
+      <stop offset="0.55" stop-color="#f0d391" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6dda4"/>
+      <stop offset="0.5" stop-color="#d9b46c"/>
+      <stop offset="1" stop-color="#b98c48"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="472" height="472" rx="116" fill="url(#bg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="116" fill="url(#glow)"/>
+  <rect x="20" y="20" width="472" height="472" rx="116" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <rect x="50" y="50" width="412" height="412" rx="92" fill="none" stroke="#f0d59c" stroke-opacity=".35" stroke-width="4"/>
+  <g fill="none" stroke="#e6c481" stroke-width="9" stroke-linecap="round" opacity=".65">
+    <path d="M256 98V78"/><path d="M166 120l-18-22"/><path d="M346 120l18-22"/><path d="M104 184l-26-14"/><path d="M408 184l26-14"/>
+    <path d="M92 268H62"/><path d="M420 268h30"/>
+  </g>
+  <g fill="none" stroke="#e6c481" stroke-opacity=".3" stroke-width="3">
+    <circle cx="256" cy="272" r="178"/>
+  </g>
+  <text x="256" y="362" text-anchor="middle" font-family="'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif" font-weight="700" font-size="252" fill="url(#gold)">言</text>
+  <path d="M256 404l9 11-9 11-9-11 9-11Z" fill="#d9b46c"/>
+</svg>
