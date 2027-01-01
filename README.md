@@ -1,6 +1,7 @@
 # 圣言 · 中文圣经研读
 
 **Shengyan · Chinese Bible Study** — 单文件 Go 后端 + 内嵌 Web 前端 + 原生服务控制台 + SQLite 研读数据库。
+<img width="1920" height="881" alt="image" src="https://github.com/user-attachments/assets/8dd26810-fccf-4099-9758-6c368aac3511" />
 
 一个可直接运行的离线圣经研读工具：双击 exe 弹出原生「服务控制台」，自动用系统浏览器打开研读界面；整个程序运行时只有 **一个 exe + 一个数据库文件**，零外部依赖、零网络请求。
 
